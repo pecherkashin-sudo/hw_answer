@@ -1,0 +1,18 @@
+body {
+  max-width: 540px;
+  margin: 40px auto;
+  padding: 0 16px;
+  font: 20px/1.5 Arial, sans-serif;
+  color: #173465;
+}
+
+button {
+  padding: 6px 12px;
+  font: inherit;
+  cursor: pointer;
+}
+
+.correct {
+  color: #17613c;
+  font-weight: bold;
+}
